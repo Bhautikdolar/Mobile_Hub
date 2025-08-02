@@ -1,0 +1,47 @@
+.mobile-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  color: #333;
+}
+
+.mobile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.mobile-card a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.mobile-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.mobile-info {
+  padding: 15px;
+}
+
+.mobile-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+}
+
+.mobile-price {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #007bff;
+  margin: 0 0 10px 0;
+}
+
+.seller-info {
+  font-size: 0.9rem;
+  color: #777;
+}
